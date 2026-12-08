@@ -12,7 +12,7 @@ A macOS menu bar app for people who code with Claude Code, ChatGPT (Codex) and A
 ![Built with Rust](https://img.shields.io/badge/built%20with-Rust-orange?logo=rust)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
 
-[Install](#install) · [What it shows](#what-it-shows) · [Alerts](#alerts) · [Build and run](#build-and-run) · [Privacy](#privacy)
+[Install](#install) · [What it shows](#what-it-shows) · [Alerts](#alerts) · [Build and run](#build-and-run) · [Privacy](#privacy) · [Support](#support)
 
 </div>
 
@@ -210,6 +210,10 @@ The same binary prints its data, for scripts and other tools.
 - ChatGPT and Antigravity sessions are told about heavy use only: processes they leave running can't be traced back to them yet.
 - macOS only.
 - Internally the app still uses its first name, DiskBar, for its bundle id, data folder and executable, so that existing settings carry over.
+
+## Support
+
+AI Slope is free. If it saves you a surprise limit or a full disk, you can [support it on Ko-fi](https://ko-fi.com/bristolwrites/goal?g=0).
 
 ## License
 
