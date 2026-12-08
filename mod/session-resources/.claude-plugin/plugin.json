@@ -1,0 +1,6 @@
+{
+  "name": "session-resources",
+  "version": "0.1.0",
+  "description": "A pane listing every local Claude Code session with its CPU, cores, RAM, out-of-RAM, disk and leftover processes, with confirmed Stop buttons. Data from the AI Slope menu bar app.",
+  "types": "./types/index.d.ts"
+}

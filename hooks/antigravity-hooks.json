@@ -1,0 +1,7 @@
+{
+  "aislope-notices": {
+    "PreInvocation": [
+      { "type": "command", "command": "'/Applications/AI Slope.app/Contents/MacOS/DiskBar' --hook antigravity", "timeout": 5 }
+    ]
+  }
+}

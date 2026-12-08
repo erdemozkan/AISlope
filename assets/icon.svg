@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- macOS icon grid: an 824pt tile, centered, 185pt corners.
+       A mid-green tile with a pale platter reads on both light and dark backgrounds. -->
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="#0F6E56"/>
+  <!-- the disk platter: rings and a hub -->
+  <circle cx="470" cy="560" r="270" fill="#E1F5EE"/>
+  <circle cx="470" cy="560" r="196" fill="none" stroke="#5DCAA5" stroke-width="12"/>
+  <circle cx="470" cy="560" r="128" fill="none" stroke="#5DCAA5" stroke-width="12"/>
+  <circle cx="470" cy="560" r="44" fill="#0F6E56"/>
+  <!-- the token: a gold coin with a spark, cut out of the platter -->
+  <circle cx="716" cy="318" r="140" fill="#0F6E56"/>
+  <circle cx="716" cy="318" r="116" fill="#EF9F27"/>
+  <path d="M 716 248 l 22 48 l 48 22 l -48 22 l -22 48 l -22 -48 l -48 -22 l 48 -22 z" fill="#412402"/>
+</svg>

@@ -1,0 +1,11 @@
+{
+  "name": "aislope",
+  "owner": { "name": "erdemozkan" },
+  "plugins": [
+    {
+      "name": "session-resources",
+      "source": "./mod/session-resources",
+      "description": "The companion mod for the AI Slope menu bar app: hands Claude's plan limits to the app, delivers its notices, and adds a pane of session resources."
+    }
+  ]
+}
